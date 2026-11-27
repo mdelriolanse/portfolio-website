@@ -8,8 +8,8 @@ export const AWARDS: Award[] = [
     date: "2026-10-04",
     grade: "University",
     description:
-      "- Built Marko, indoor AR navigation from a single phone with no beacons ([Write-up](/blog/marko) · [Website](https://get-marko.vercel.app))",
-    referenceLink: "https://get-marko.vercel.app",
+      "- Built Marko, indoor AR navigation from a single phone with no beacons ([Write-up](/blog/marko) · [Website](https://trymarko.io))",
+    referenceLink: "https://trymarko.io",
   },
   {
     id: "dell-nvidia-hackathon-2026",

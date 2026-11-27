@@ -26,7 +26,7 @@ import {
 
 /*
  * Figures for the "How marko finds you inside a building" post, ported from
- * marko's own write-up (get-marko.vercel.app/blog). They run on the real PSB
+ * marko's own write-up (trymarko.io/blog). They run on the real PSB
  * map exported by marko's tools/psb/export_writeup.py, served from
  * public/images/blog/marko/. Canvases are recoloured from the --chart-*
  * tokens on every theme change, so they follow the site palette.

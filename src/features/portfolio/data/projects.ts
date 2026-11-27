@@ -8,7 +8,7 @@ export const PROJECTS: Project[] = [
       start: "10.2026",
       end: "10.2026",
     },
-    link: "https://get-marko.vercel.app",
+    link: "https://trymarko.io",
     skills: [
       "Swift",
       "ARKit",
@@ -18,9 +18,24 @@ export const PROJECTS: Project[] = [
       "RunPod",
       "ElevenLabs",
     ],
-    description: `Indoor AR navigation app piloted on a multi-story Cornell academic building. / 2nd Place — MLH Big Red Hacks 2026 · [Write-up](/blog/marko)
-- Mapped a multi-story Cornell academic building for routing (Swift, ARKit)
+    description: `Indoor AR navigation app piloted in a multi-story Cornell academic building. / 2nd Place — MLH Big Red Hacks 2026 · [Write-up](/blog/marko)
+- Piloted an indoor AR navigation app (Swift, ARKit), mapping a multi-story Cornell academic building for routing
 - Solved indoor positioning, where GPS is unreliable, with quick, precise localization from what the camera sees and no beacons or routers, via PyTorch/RoMa and Open3D on RunPod GPUs; added an ElevenLabs voice agent
+`,
+    isExpanded: true,
+  },
+  {
+    id: "stitch",
+    title: "Stitch",
+    period: {
+      start: "10.2026",
+      end: "10.2026",
+    },
+    link: "https://get-stitch.vercel.app/",
+    skills: ["Swift", "macOS", "Qwen3.5-27B", "LLM", "Rules Engine", "Git"],
+    description: `macOS IT assistant that rolls out, installs, and teaches company software.
+- Built a Swift macOS IT assistant that rolls out, installs, and teaches company software via on-screen walkthroughs
+- Grounded answers in company docs via a deterministic rules engine over a git-synced repo, prompting Qwen3.5-27B
 `,
     isExpanded: true,
   },
@@ -42,7 +57,7 @@ export const PROJECTS: Project[] = [
       "Node.js",
       "Python",
     ],
-    description: `On-premises AI maintenance agent that turns machinery fault signals into cited, verified work orders. / 2nd Place — Dell × NVIDIA AI Hackathon at Cornell 2026 · [Write-up](/blog/groundwork) · [Source](https://github.com/mdelriolanse/groundwork)
+    description: `On-premises AI maintenance agent that turns machinery fault signals into cited, verified work orders. / 2nd Place — Dell × NVIDIA AI Hackathon at Cornell 2026 · [Write-up](/blog/groundwork) · [Pitch Deck](https://groundwork-pitch.vercel.app/) · [Source](https://github.com/mdelriolanse/groundwork)
 - Co-built the agent loop that turns fault signals into cited, verified work orders
 - Served Qwen3.6-35B-A3B via llama.cpp on Grace Blackwell inside OpenShell; its egress policy denied exfiltration
 `,

@@ -16,20 +16,35 @@ export const EXPERIENCES: Experience[] = [
     locationType: "On-site",
     positions: [
       {
+        id: "options-swe-intern-part-time",
+        title: "Software Engineering Intern (Part-time), PrivateMind Platform",
+        employmentPeriod: {
+          start: "10.2026",
+          end: "11.2026",
+        },
+        employmentType: "Part-time",
+        icon: <CodeXmlIcon />,
+        description: `- Built the bot platform: redesigned chat interface, a computer-use harness (screen vision + input control) for each bot's Linux box, and crons jittered across a 5-minute window so queued jobs don't spike GPU load.
+- Built rolling context compression so single-thread bots keep conversational context past the model's context cutoff.
+- Built an RDP connector so clients can natively attach their own Windows machines to [PrivateMind](https://www.privatemind.com/) workspaces.`,
+        skills: ["Linux", "Computer Use", "LLM Agents", "RDP", "Cron"],
+        isExpanded: true,
+      },
+      {
         id: "options-swe-intern",
-        title: "Software Engineering Intern, PrivateMind Platform",
+        title: "Software Engineering Intern",
         employmentPeriod: {
           start: "06.2026",
           end: "08.2026",
         },
         employmentType: "Internship",
         icon: <CodeXmlIcon />,
-        description: `- Owned and shipped an OpenAI-compatible REST Batch API end-to-end on cloud-native Kubernetes infrastructure: async GPU workers, exactly-once billing for consistency, DB schema, SDK, Helm deployment, ~7,000 lines of tests.
-- Benchmarked frontier LLMs before production serving: Poisson-distributed concurrency sweeps measuring time-to-first-token, inter-token latency, and throughput at p50/p95/p99 across multi-GPU HGX deployments.
-- Owned LLM inference gateway load management on NVIDIA B200/B300 GPUs: priority scheduling so batch cannot starve interactive chat, per-model streaming timeouts, and token-budget admission control on GPU memory pressure.
-- Deployed a novel text-to-image model to production (GPU config, gateway routing, bounded concurrency, pricing, UI) and built the content-safety guardrail layer: a moderation API and an actionable error taxonomy for opaque refusals.
-- Merged 133 PRs across 10 repos in Rust, TypeScript, Python, SQL, and Helm through GitHub Actions CI/CD, building distributed systems for scalability; unified two agent execution paths, deleting ~6,000 legacy lines.
-- Shipped a nightly memory-consolidation engine, an automation builder driven by a backend tool-calling loop, chat streaming hardened against state bugs, and an inline co-editing canvas with conflict auto-resolution.`,
+        description: `- Built load management for the Rust LLM gateway on NVIDIA B200/B300 GPUs: token-budget admission control gated on engine memory pressure, priority scheduling so batch cannot starve chat, and per-key in-flight limits.
+- Designed and shipped an OpenAI-compatible Batch API end to end (public API, async GPU worker, SQL schema, Python SDK, Helm): exactly-once billing verified under concurrency tests, ~7K lines of contract tests.
+- Benchmarked LLMs with Poisson concurrency sweeps: TTFT, inter-token latency, and throughput at p50/p95/p99.
+- Shipped a text-to-image model to production: GPU config, gateway routing, bounded concurrency, pricing, and UI.
+- Built the content-safety layer (moderation API, chat gate, refusal taxonomy) and security fixes in auth and metering.
+- Merged 133 PRs across 10 repos (TypeScript, Rust, SQL, Python, Helm); unified agent paths, cutting ~6K lines.`,
         skills: [
           "Linux",
           "Kubernetes",
