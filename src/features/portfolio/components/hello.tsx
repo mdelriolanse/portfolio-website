@@ -60,6 +60,13 @@ const WORK: Work[] = [
       { label: "Site", href: "https://trymarko.io" },
     ],
   },
+  {
+    category: "IT Administration",
+    title: "Stitch",
+    description:
+      "A native macOS IT assistant that installs company software and walks employees through it on screen.",
+    links: [{ label: "Site", href: "https://get-stitch.vercel.app/" }],
+  },
 ]
 
 const ROW =
