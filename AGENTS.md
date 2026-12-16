@@ -48,6 +48,14 @@ All content lives in `src/features/doc/content/` as MDX files, split into `blog/
 - **Data layer**: `src/features/doc/data/documents.ts` (`getAllDocs`, `getDocBySlug`, `getDocsByCategory`)
 - **Blog UI**: `src/features/blog/` (rendering only, imports data from `features/doc`)
 
+## Visual QA
+
+This site is mostly frontend. Before returning work that changes UI, layout, or rendered content:
+
+- Visually validate and user-test the change in a real browser. A single static screenshot is not enough.
+- Check aesthetics and function together: type, spacing, contrast, states, links, and the paths around the change.
+- Keep a working browser available, and drive it through the agent harness rather than assuming the page rendered.
+
 ## Coding guidelines
 
 - TypeScript strict mode; explicit types when necessary
