@@ -1,3 +1,4 @@
+import type { Route } from "next"
 import Link from "next/link"
 
 import { AWARDS } from "@/features/portfolio/data/awards"
@@ -419,7 +420,7 @@ function Pill({
   }
 
   return (
-    <Link href={href} className={classes}>
+    <Link href={href as Route} className={classes}>
       {children}
     </Link>
   )
